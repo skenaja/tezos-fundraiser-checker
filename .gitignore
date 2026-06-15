@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+*.tsbuildinfo
+
+# The repo-root .gitignore ignores `index.html` globally; this app needs its
+# Vite entry committed, so re-include it here.
+!index.html
